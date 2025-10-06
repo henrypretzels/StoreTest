@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "958584140883",
+    "project_id": "urilogin-teste",
+    "storage_bucket": "urilogin-teste.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:958584140883:android:6cf1e4e15072b7b36a02a6",
+        "android_client_info": {
+          "package_name": "br.com.girardon.loginfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsVmV7wXyrbT6SEioL1rlWdMBLZ1zt5ww"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
