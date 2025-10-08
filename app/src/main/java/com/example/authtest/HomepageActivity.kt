@@ -40,14 +40,23 @@ class HomepageActivity : AppCompatActivity() {
         val userDao = db.userDao()
 
         lifecycleScope.launch(Dispatchers.IO) {
-            // Insert a user
-            val user = User(name = "Henrique", email = "henrique@example.com")
-            userDao.insert(user)
-            Log.d("HomepageActivity", "User inserted: $user")
+            // Clear all tables
+            db.clearAllTables()
+            Log.d("DB_OPERATION", "All tables cleared")
+
+            // Insert users
+            val user1 = User(name = "Henrique", email = "henrique@example.com")
+            userDao.insert(user1)
+            Log.d("DB_OPERATION", "User inserted: $user1")
+
+            val user2 = User(name = "Jane Doe", email = "jane.doe@example.com")
+            userDao.insert(user2)
+            Log.d("DB_OPERATION", "User inserted: $user2")
 
             // Read all users
             val users = userDao.getAll()
-            Log.d("HomepageActivity", "All users: $users")
+            Log.d("DB_OPERATION", "All users: $users")
+
             val newStudent = Student(name = "Ana Silva", age = 22)
             firestoreRepository.addStudent(newStudent)
         }
