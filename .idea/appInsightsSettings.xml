@@ -8,10 +8,10 @@
             <InsightsFilterSettings>
               <option name="connection">
                 <ConnectionSetting>
-                  <option name="appId" value="br.com.girardon.loginfirebase" />
-                  <option name="mobileSdkAppId" value="1:958584140883:android:6cf1e4e15072b7b36a02a6" />
-                  <option name="projectId" value="urilogin-teste" />
-                  <option name="projectNumber" value="958584140883" />
+                  <option name="appId" value="com.example.authtest" />
+                  <option name="mobileSdkAppId" value="1:895532608523:android:ecbdad0bc8a92871342b0e" />
+                  <option name="projectId" value="authtest-b4e89" />
+                  <option name="projectNumber" value="895532608523" />
                 </ConnectionSetting>
               </option>
               <option name="signal" value="SIGNAL_UNSPECIFIED" />

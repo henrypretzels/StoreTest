@@ -1,16 +1,18 @@
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
-    
+    alias(libs.plugins.ksp)
+    alias(libs.plugins.androidx.room)
     id("com.google.gms.google-services")
 }
 
 android {
-    namespace = "br.com.girardon.loginfirebase"
+    namespace =  "com.example.authtest"
     compileSdk = 36
 
+
     defaultConfig {
-        applicationId = "br.com.girardon.loginfirebase"
+        applicationId =  "com.example.authtest"
         minSdk = 30
         targetSdk = 36
         versionCode = 1
@@ -38,7 +40,7 @@ android {
 }
 
 dependencies {
-
+    val room_version = "2.6.1"
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
     implementation(libs.material)
@@ -50,6 +52,14 @@ dependencies {
     implementation(platform("com.google.firebase:firebase-bom:34.3.0"))
     implementation("com.google.firebase:firebase-analytics")
     implementation("com.google.firebase:firebase-auth")
+    implementation("com.google.firebase:firebase-firestore")
+    implementation("androidx.room:room-runtime:${room_version}")
+    ksp("androidx.room:room-compiler:$room_version")
+    implementation("androidx.room:room-ktx:${room_version}")
+    testImplementation("androidx.room:room-testing:${room_version}")
 
 
+}
+room {
+    schemaDirectory("$projectDir/schemas")
 }

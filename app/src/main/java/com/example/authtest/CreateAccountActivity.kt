@@ -1,4 +1,4 @@
-package br.com.girardon.loginfirebase
+package com.example.authtest
 
 import android.content.Intent
 import android.os.Bundle

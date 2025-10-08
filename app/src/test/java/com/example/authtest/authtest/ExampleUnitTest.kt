@@ -1,4 +1,4 @@
-package br.com.girardon.loginfirebase
+package com.example.authtest.authtest
 
 import org.junit.Test
 
