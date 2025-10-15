@@ -59,6 +59,9 @@ class HomepageActivity : AppCompatActivity() {
 
             val newStudent = Student(name = "Ana Silva", age = 22)
             firestoreRepository.addStudent(newStudent)
+
+            // List all students
+            firestoreRepository.listAllStudents()
         }
 
     }
